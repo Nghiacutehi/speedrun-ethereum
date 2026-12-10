@@ -1,0 +1,11 @@
+Hoàn thành các challenge tại https://speedrunethereum.com/.
+
+Bài tập chia làm 2 phần:
+
+Cá nhân: Hoàn thành toàn bộ các challenge từ 0 đến 5.
+Bài làm đăng github cá nhân, điền link đến repo và screenshot minh chứng submission vào file, đặt tên MSSV.pdf.
+Nhóm: Viết báo cáo tìm hiểu và demo mở rộng 1 challenge
+Chọn 1 challenge bất kỳ trong các challenge 4 6 7 8.
+Tìm hiểu chủ đề của challenge đó, viết báo cáo tổng hợp không quá 20 trang.
+Làm demo và trình bày trước lớp (tùy chọn).  
+Tổng hợp báo cáo bài làm cá nhân và báo cáo của nhóm vào 1 thư mục, đặt tên MSSV1_MSSV2....zip.
